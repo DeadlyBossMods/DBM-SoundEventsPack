@@ -14,6 +14,8 @@ Just install this with your addon client, or download and unzip and drop the DBM
 ## Music pack authors:
 Set `length` to the track duration in seconds on each entry in `DBM.Music`, `DBM.DungeonMusic`, and `DBM.BattleMusic`. For the `AddMusic`, `AddDungeonMusic`, and `AddBattleMusic` APIs, pass the duration as the third argument. Tracks without a positive length are excluded from Random when automatic song changes are enabled; they remain available otherwise.
 
+Automatic song changes play every eligible track once in shuffled order before reshuffling. Starting new playback or stopping music resets the playlist.
+
 To measure a bundled audio file, run `ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 "path/to/song.ogg"`.
 
 ## Additional Note:
